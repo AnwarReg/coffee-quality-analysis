@@ -1,0 +1,6 @@
+Processing.Method,count,mean,median,std
+Washed / Wet,812,81.964618,82.420000,2.684735
+Natural / Dry,251,82.354143,82.750000,2.749929
+Semi-washed / Semi-pulped,56,82.633571,82.500000,1.766705
+Other,26,81.278462,81.830000,3.998302
+Pulped natural / honey,14,82.807857,82.665000,1.687243
