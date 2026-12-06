@@ -1,0 +1,8 @@
+sensory_rating,paired_count,excluded_count,zero_rating_count,rating_std,pearson_r
+Flavor,1310,1,0,0.341897,0.831510
+Aftertaste,1310,1,0,0.349867,0.819488
+Balance,1310,1,0,0.349304,0.771488
+Acidity,1310,1,0,0.319912,0.701282
+Aroma,1310,1,0,0.315845,0.692489
+Body,1310,1,0,0.293129,0.647075
+Sweetness,1310,1,0,0.454991,0.434708
